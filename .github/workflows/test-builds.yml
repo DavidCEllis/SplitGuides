@@ -32,7 +32,7 @@ jobs:
 
     - name: Install the module
       run: |
-        uv sync --group build
+        uv sync --locked --group build
 
     - name: Build the application
       run: >-
